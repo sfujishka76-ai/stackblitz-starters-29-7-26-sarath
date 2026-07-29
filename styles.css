@@ -1,0 +1,1297 @@
+/* =====================================
+   RESET
+====================================== */
+
+*{
+
+  margin:0;
+
+  padding:0;
+
+  box-sizing:border-box;
+
+}
+
+
+html{
+
+  scroll-behavior:smooth;
+
+}
+
+
+body{
+
+  font-family:'Poppins',sans-serif;
+
+  background:#FDF8F0;
+
+  color:#3A2C1A;
+
+  overflow-x:hidden;
+
+}
+
+
+/* =====================================
+   COMMON
+====================================== */
+
+section{
+
+  padding:100px 20px;
+
+  text-align:center;
+
+}
+
+
+.section-subtitle{
+
+  font-family:'Cormorant Garamond',serif;
+
+  font-size:23px;
+
+  font-style:italic;
+
+  letter-spacing:2px;
+
+  color:#9B6C20;
+
+  margin-bottom:10px;
+
+}
+
+
+section h2{
+
+  font-family:'Cinzel',serif;
+
+  font-size:45px;
+
+  color:#9B6C20;
+
+  margin-bottom:25px;
+
+}
+
+
+button{
+
+  padding:17px 45px;
+
+  border:none;
+
+  border-radius:50px;
+
+  background:
+
+  linear-gradient(
+
+  135deg,
+
+  #E6C35C,
+
+  #A97716
+
+  );
+
+  color:#FFFFFF;
+
+  font-family:'Poppins',sans-serif;
+
+  font-size:16px;
+
+  font-weight:600;
+
+  letter-spacing:1px;
+
+  cursor:pointer;
+
+  box-shadow:
+
+  0 12px 35px
+
+  rgba(169,119,22,.35);
+
+  transition:.4s;
+
+}
+
+
+button:hover{
+
+  transform:
+
+  translateY(-5px);
+
+  box-shadow:
+
+  0 20px 40px
+
+  rgba(169,119,22,.45);
+
+}
+
+
+/* =====================================
+   HERO
+====================================== */
+
+.hero{
+
+  min-height:100vh;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  padding:40px 20px;
+
+  background:
+
+  linear-gradient(
+
+  rgba(30,20,10,.58),
+
+  rgba(30,20,10,.68)
+
+  ),
+
+  url("assets/couple.jpeg");
+
+  background-size:cover;
+
+  background-position:center;
+
+}
+
+
+.overlay{
+
+  width:100%;
+
+  max-width:900px;
+
+  padding:70px 50px;
+
+  text-align:center;
+
+  background:
+
+  rgba(255,255,255,.16);
+
+  backdrop-filter:
+
+  blur(18px);
+
+  border-radius:35px;
+
+  border:
+
+  1px solid
+
+  rgba(212,175,55,.45);
+
+  box-shadow:
+
+  0 25px 80px
+
+  rgba(0,0,0,.35),
+
+  0 0 40px
+
+  rgba(212,175,55,.20);
+
+}
+
+
+.top-design{
+
+  color:#E6C35C;
+
+  font-size:25px;
+
+  margin-bottom:18px;
+
+}
+
+
+.invite{
+
+  font-family:
+
+  'Cormorant Garamond',
+
+  serif;
+
+  font-size:34px;
+
+  font-style:italic;
+
+  color:#FFFFFF;
+
+  letter-spacing:2px;
+
+}
+
+
+.request{
+
+  margin:25px 0;
+
+  font-family:
+
+  'Cormorant Garamond',
+
+  serif;
+
+  font-size:23px;
+
+  font-style:italic;
+
+  line-height:1.7;
+
+  color:#F8F4EC;
+
+}
+
+
+.couple-names{
+
+  margin:25px 0;
+
+}
+
+
+.groom-name,
+
+.bride-name{
+
+  font-family:
+
+  'Great Vibes',
+
+  cursive;
+
+  font-size:105px;
+
+  font-weight:400;
+
+  color:#E9C96B;
+
+  letter-spacing:2px;
+
+  text-shadow:
+
+  0 4px 15px
+
+  rgba(0,0,0,.35),
+
+  0 0 20px
+
+  rgba(255,215,0,.35);
+
+}
+
+
+.divider{
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  margin:25px 0;
+
+}
+
+
+.divider::before,
+
+.divider::after{
+
+  content:"";
+
+  width:130px;
+
+  height:2px;
+
+  background:
+
+  linear-gradient(
+
+  to right,
+
+  transparent,
+
+  #D4AF37,
+
+  transparent
+
+  );
+
+  margin:0 20px;
+
+}
+
+
+.divider span{
+
+  font-size:40px;
+
+  color:#E95D82;
+
+}
+
+
+.gold-line{
+
+  width:180px;
+
+  height:2px;
+
+  margin:25px auto;
+
+  background:
+
+  linear-gradient(
+
+  to right,
+
+  transparent,
+
+  #E6C35C,
+
+  transparent
+
+  );
+
+}
+
+
+.date{
+
+  font-family:
+
+  'Cinzel',
+
+  serif;
+
+  font-size:20px;
+
+  line-height:1.8;
+
+  color:#FFFFFF;
+
+  letter-spacing:2px;
+
+}
+
+
+/* =====================================
+   LUXURY MUHURTHAM
+====================================== */
+
+.time{
+
+  display:inline-block;
+
+  margin-top:25px;
+
+  padding:16px 42px 18px;
+
+  background:
+
+  linear-gradient(
+
+  135deg,
+
+  rgba(255,255,255,.10),
+
+  rgba(200,160,69,.18)
+
+  );
+
+  border-top:
+
+  1px solid
+
+  rgba(230,195,92,.65);
+
+  border-bottom:
+
+  1px solid
+
+  rgba(230,195,92,.65);
+
+  border-radius:8px;
+
+  box-shadow:
+
+  0 8px 25px
+
+  rgba(0,0,0,.18),
+
+  inset 0 0 20px
+
+  rgba(230,195,92,.08);
+
+}
+
+
+.muhurtham-label{
+
+  display:block;
+
+  font-family:
+
+  'Cinzel',
+
+  serif;
+
+  font-size:13px;
+
+  font-weight:600;
+
+  text-transform:uppercase;
+
+  letter-spacing:5px;
+
+  color:#E6C35C;
+
+  margin-bottom:7px;
+
+}
+
+
+.muhurtham-time{
+
+  display:block;
+
+  font-family:
+
+  'Cormorant Garamond',
+
+  serif;
+
+  font-size:32px;
+
+  font-weight:600;
+
+  font-style:italic;
+
+  letter-spacing:2px;
+
+  color:#FFF4C9;
+
+  text-shadow:
+
+  0 2px 8px
+
+  rgba(0,0,0,.50);
+
+}
+
+
+.hero button{
+
+  display:block;
+
+  margin:35px auto 0;
+
+}
+
+
+/* =====================================
+   COUNTDOWN
+====================================== */
+
+#invitation{
+
+  background:
+
+  linear-gradient(
+
+  135deg,
+
+  #FFFDF8,
+
+  #F5E9D2
+
+  );
+
+}
+
+
+.count-text{
+
+  font-family:
+
+  'Cormorant Garamond',
+
+  serif;
+
+  font-size:22px;
+
+  font-style:italic;
+
+  color:#6F5730;
+
+  margin-bottom:45px;
+
+}
+
+
+.timer{
+
+  display:flex;
+
+  justify-content:center;
+
+  gap:25px;
+
+  flex-wrap:wrap;
+
+}
+
+
+.box{
+
+  width:145px;
+
+  height:145px;
+
+  display:flex;
+
+  flex-direction:column;
+
+  align-items:center;
+
+  justify-content:center;
+
+  background:
+
+  linear-gradient(
+
+  145deg,
+
+  #FFFFFF,
+
+  #F4DEAA
+
+  );
+
+  border:
+
+  2px solid
+
+  #C8A045;
+
+  border-radius:25px;
+
+  box-shadow:
+
+  0 15px 35px
+
+  rgba(155,108,32,.20);
+
+  transition:.4s;
+
+}
+
+
+.box:hover{
+
+  transform:
+
+  translateY(-9px);
+
+}
+
+
+.box span{
+
+  font-family:
+
+  'Cinzel',
+
+  serif;
+
+  font-size:50px;
+
+  font-weight:700;
+
+  color:#9B6C20;
+
+}
+
+
+.box p{
+
+  margin-top:10px;
+
+  font-size:14px;
+
+  font-weight:600;
+
+  letter-spacing:2px;
+
+  text-transform:uppercase;
+
+  color:#6B4C1D;
+
+}
+
+
+/* =====================================
+   BRIDE AND GROOM
+====================================== */
+
+.couple{
+
+  background:#FFFFFF;
+
+}
+
+
+.couple-container{
+
+  max-width:1000px;
+
+  margin:50px auto 0;
+
+  display:flex;
+
+  justify-content:center;
+
+  gap:35px;
+
+  flex-wrap:wrap;
+
+}
+
+
+.card{
+
+  width:420px;
+
+  padding:50px 35px;
+
+  background:
+
+  linear-gradient(
+
+  145deg,
+
+  #FFFDF8,
+
+  #F5E8CF
+
+  );
+
+  border:
+
+  1px solid
+
+  rgba(200,160,69,.55);
+
+  border-radius:25px;
+
+  box-shadow:
+
+  0 18px 45px
+
+  rgba(155,108,32,.16);
+
+  transition:.4s;
+
+}
+
+
+.card:hover{
+
+  transform:
+
+  translateY(-8px);
+
+}
+
+
+.person-icon{
+
+  font-size:45px;
+
+  margin-bottom:12px;
+
+}
+
+
+.person-title{
+
+  font-family:
+
+  'Cinzel',
+
+  serif;
+
+  font-size:13px;
+
+  letter-spacing:4px;
+
+  text-transform:uppercase;
+
+  color:#9B6C20;
+
+}
+
+
+.card h2{
+
+  font-family:
+
+  'Great Vibes',
+
+  cursive;
+
+  font-size:55px;
+
+  color:#9B6C20;
+
+  margin:15px 0;
+
+}
+
+
+.card p{
+
+  line-height:1.9;
+
+  color:#5D4828;
+
+}
+
+
+.card-line{
+
+  width:100px;
+
+  height:2px;
+
+  margin:20px auto;
+
+  background:
+
+  linear-gradient(
+
+  to right,
+
+  transparent,
+
+  #C8A045,
+
+  transparent
+
+  );
+
+}
+
+
+/* =====================================
+   WEDDING DETAILS
+====================================== */
+
+.details{
+
+  background:
+
+  linear-gradient(
+
+  135deg,
+
+  #F5E9D2,
+
+  #FFFDF8
+
+  );
+
+}
+
+
+.details-card,
+
+.reception-card{
+
+  max-width:600px;
+
+  margin:35px auto 0;
+
+  padding:50px 30px;
+
+  background:#FFFFFF;
+
+  border-radius:25px;
+
+  border:
+
+  1px solid
+
+  rgba(200,160,69,.50);
+
+  box-shadow:
+
+  0 18px 45px
+
+  rgba(155,108,32,.15);
+
+}
+
+
+.detail-icon{
+
+  font-size:45px;
+
+  margin-bottom:15px;
+
+}
+
+
+.details-card h3,
+
+.reception-card h3{
+
+  font-family:
+
+  'Cinzel',
+
+  serif;
+
+  color:#9B6C20;
+
+  font-size:24px;
+
+  margin-bottom:12px;
+
+}
+
+
+.details-card p,
+
+.reception-card p{
+
+  line-height:1.9;
+
+  color:#5D4828;
+
+}
+
+
+.ceremony-time,
+
+.reception-time{
+
+  font-family:
+
+  'Cormorant Garamond',
+
+  serif;
+
+  font-size:25px;
+
+  font-weight:600;
+
+  font-style:italic;
+
+  color:#9B6C20 !important;
+
+}
+
+
+.small-line{
+
+  width:70px;
+
+  height:2px;
+
+  margin:20px auto;
+
+  background:#C8A045;
+
+}
+
+
+.details-card button{
+
+  margin-top:25px;
+
+}
+
+
+/* =====================================
+   RECEPTION
+====================================== */
+
+.reception{
+
+  background:#FFFFFF;
+
+}
+
+
+/* =====================================
+   CONTACT
+====================================== */
+
+.contact{
+
+  background:
+
+  linear-gradient(
+
+  135deg,
+
+  #FFFDF8,
+
+  #F4E5C8
+
+  );
+
+}
+
+
+.contact-numbers{
+
+  display:flex;
+
+  justify-content:center;
+
+  gap:20px;
+
+  flex-wrap:wrap;
+
+  margin-top:35px;
+
+}
+
+
+.contact-numbers a{
+
+  padding:15px 25px;
+
+  border-radius:50px;
+
+  text-decoration:none;
+
+  color:#FFFFFF;
+
+  background:
+
+  linear-gradient(
+
+  135deg,
+
+  #C8A045,
+
+  #9B6C20
+
+  );
+
+  box-shadow:
+
+  0 10px 25px
+
+  rgba(155,108,32,.25);
+
+}
+
+
+/* =====================================
+   PHOTO
+====================================== */
+
+.gallery{
+
+  background:#FFFFFF;
+
+}
+
+
+.gallery-grid{
+
+  max-width:700px;
+
+  margin:40px auto 0;
+
+}
+
+
+.gallery-grid img{
+
+  width:100%;
+
+  display:block;
+
+  border-radius:25px;
+
+  border:
+
+  8px solid
+
+  #FFFFFF;
+
+  box-shadow:
+
+  0 20px 55px
+
+  rgba(0,0,0,.22);
+
+}
+
+
+/* =====================================
+   FOOTER
+====================================== */
+
+.footer{
+
+  padding:80px 20px;
+
+  text-align:center;
+
+  color:#FFFFFF;
+
+  background:
+
+  linear-gradient(
+
+  135deg,
+
+  #3A2C1A,
+
+  #6D4C20
+
+  );
+
+}
+
+
+.footer-design{
+
+  color:#E6C35C;
+
+  font-size:25px;
+
+  margin-bottom:20px;
+
+}
+
+
+.footer h2{
+
+  font-family:
+
+  'Great Vibes',
+
+  cursive;
+
+  font-size:65px;
+
+  font-weight:400;
+
+  color:#E9C96B;
+
+  margin-bottom:20px;
+
+}
+
+
+.footer p{
+
+  font-family:
+
+  'Cormorant Garamond',
+
+  serif;
+
+  font-size:21px;
+
+  line-height:1.7;
+
+}
+
+
+.with-love{
+
+  margin-top:30px;
+
+  font-style:italic;
+
+}
+
+
+.footer h3{
+
+  margin-top:12px;
+
+  font-family:
+
+  'Cinzel',
+
+  serif;
+
+  color:#E6C35C;
+
+}
+
+
+/* =====================================
+   MOBILE
+====================================== */
+
+@media(max-width:768px){
+
+  section{
+
+    padding:75px 15px;
+
+  }
+
+
+  section h2{
+
+    font-size:32px;
+
+  }
+
+
+  .overlay{
+
+    padding:45px 20px;
+
+  }
+
+
+  .invite{
+
+    font-size:27px;
+
+  }
+
+
+  .request{
+
+    font-size:19px;
+
+  }
+
+
+  .groom-name,
+
+  .bride-name{
+
+    font-size:70px;
+
+  }
+
+
+  .divider::before,
+
+  .divider::after{
+
+    width:65px;
+
+    margin:0 10px;
+
+  }
+
+
+  .date{
+
+    font-size:16px;
+
+  }
+
+
+  .time{
+
+    padding:13px 20px 15px;
+
+  }
+
+
+  .muhurtham-label{
+
+    font-size:10px;
+
+    letter-spacing:3px;
+
+  }
+
+
+  .muhurtham-time{
+
+    font-size:24px;
+
+    letter-spacing:1px;
+
+  }
+
+
+  .timer{
+
+    gap:12px;
+
+  }
+
+
+  .box{
+
+    width:135px;
+
+    height:125px;
+
+  }
+
+
+  .box span{
+
+    font-size:42px;
+
+  }
+
+
+  .card{
+
+    width:100%;
+
+    padding:40px 20px;
+
+  }
+
+
+  .card h2{
+
+    font-size:48px;
+
+  }
+
+
+  .details-card,
+
+  .reception-card{
+
+    padding:40px 20px;
+
+  }
+
+
+  .footer h2{
+
+    font-size:52px;
+
+  }
+
+}
