@@ -2,291 +2,289 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-    <title>Sarath ❤️ Krishna Priya | Wedding Invitation</title>
-
-    <!-- CSS -->
-    <link rel="stylesheet" href="styles.css" />
-
-    <!-- Google Fonts -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Sarath &amp; Krishna Priya | Wedding Invitation</title>
+    <meta
+      name="description"
+      content="You are cordially invited to the wedding of Sarath &amp; Krishna Priya — 06 September 2026, Kozhikode."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Great+Vibes&family=Josefin+Sans:wght@300;400;500;600&display=swap"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="styles.css" />
   </head>
-
   <body>
-    <!-- =====================================
-       HERO SECTION
-  ====================================== -->
+    <!-- WELCOME GATE -->
+    <div class="welcome" id="welcome" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
+      <div class="welcome-bg" aria-hidden="true">
+        <img src="./assets/couple-portrait.jpeg" alt="" />
+        <div class="welcome-wash"></div>
+      </div>
+      <div class="welcome-content">
+        <p class="welcome-eyebrow">Wedding Invitation</p>
+        <h1 id="welcomeTitle" class="welcome-names">
+          Sarath
+          <span>&amp;</span>
+          Krishna Priya
+        </h1>
+        <p class="welcome-date">06 September 2026</p>
+        <button type="button" class="btn welcome-btn" id="enterBtn">
+          Open Invitation
+        </button>
+        <p class="welcome-hint">Music will play softly</p>
+      </div>
+    </div>
 
-    <section class="hero">
-      <div class="overlay">
-        <div class="top-design">❦ &nbsp; ❦ &nbsp; ❦</div>
+    <!-- MUSIC -->
+    <audio id="bgMusic" loop preload="auto" playsinline>
+      <source src="./assets/perfect.mp3" type="audio/mpeg" />
+    </audio>
+    <button
+      type="button"
+      class="music-toggle"
+      id="musicToggle"
+      aria-label="Toggle music"
+      aria-pressed="false"
+      hidden
+    >
+      <span class="music-icon music-icon-on" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6">
+          <path d="M9 18V5l12-2v13" />
+          <circle cx="6" cy="18" r="3" />
+          <circle cx="18" cy="16" r="3" />
+        </svg>
+      </span>
+      <span class="music-icon music-icon-off" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6">
+          <path d="M9 18V5l12-2v13" />
+          <circle cx="6" cy="18" r="3" />
+          <circle cx="18" cy="16" r="3" />
+          <path d="M3 3l18 18" />
+        </svg>
+      </span>
+      <span class="music-pulse" aria-hidden="true"></span>
+    </button>
 
-        <p class="invite">Together with their Beloved Families</p>
+    <!-- FLOATING PETALS -->
+    <div class="petals" id="petals" aria-hidden="true"></div>
 
-        <p class="request">
-          Request the honour of your gracious presence
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero-media" aria-hidden="true">
+        <img
+          src="./assets/couple-portrait.jpeg"
+          alt=""
+          class="hero-photo"
+        />
+        <div class="hero-wash"></div>
+      </div>
+
+      <div class="hero-content">
+        <p class="hero-eyebrow reveal">Together with their families</p>
+        <p class="hero-invite reveal">
+          request the honour of your presence
           <br />
-          to celebrate the wedding of
+          at the wedding of
         </p>
 
-        <div class="couple-names">
-          <h1 class="groom-name">Sarath</h1>
-
-          <div class="divider">
-            <span>❤</span>
-          </div>
-
-          <h1 class="bride-name">Krishna Priya</h1>
+        <div class="hero-names reveal">
+          <h1 class="name">Sarath</h1>
+          <p class="ampersand" aria-hidden="true">&amp;</p>
+          <h1 class="name">Krishna Priya</h1>
         </div>
 
-        <div class="gold-line"></div>
+        <div class="hero-ornament reveal" aria-hidden="true"></div>
 
-        <p class="date">
-          Sunday
-          <br />
-          06 September 2026
-        </p>
+        <p class="hero-date reveal">Sunday · 06 September 2026</p>
+        <p class="hero-muhurtham reveal">Muhurtham · 11:56 AM – 12:44 PM</p>
 
-        <p class="time">
-          <span class="muhurtham-label"> Muhurtham </span>
-
-          <span class="muhurtham-time"> 11:56 AM – 12:44 PM </span>
-        </p>
-
-        <button id="openBtn">Open Invitation</button>
+        <button type="button" id="openBtn" class="btn reveal">
+          View Details
+        </button>
       </div>
+
+      <a href="#invitation" class="scroll-hint" aria-label="Scroll to invitation">
+        <span></span>
+      </a>
     </section>
 
-    <!-- =====================================
-       COUNTDOWN
-  ====================================== -->
-
-    <section id="invitation">
-      <div class="countdown">
-        <p class="section-subtitle">The Beginning of Forever</p>
-
-        <h2>Wedding Countdown</h2>
-
-        <p class="count-text">
+    <!-- COUNTDOWN -->
+    <section id="invitation" class="countdown">
+      <div class="section-inner">
+        <p class="eyebrow reveal">The Beginning of Forever</p>
+        <h2 class="section-title reveal">Wedding Countdown</h2>
+        <p class="section-lead reveal">
           Counting down to the most beautiful day of our lives
         </p>
 
-        <div class="timer">
-          <div class="box">
+        <div class="timer reveal" role="timer" aria-live="polite">
+          <div class="time-unit">
             <span id="days">00</span>
-
             <p>Days</p>
           </div>
-
-          <div class="box">
+          <div class="time-unit">
             <span id="hours">00</span>
-
             <p>Hours</p>
           </div>
-
-          <div class="box">
+          <div class="time-unit">
             <span id="minutes">00</span>
-
             <p>Minutes</p>
           </div>
-
-          <div class="box">
+          <div class="time-unit">
             <span id="seconds">00</span>
-
             <p>Seconds</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- =====================================
-       BRIDE AND GROOM
-  ====================================== -->
-
+    <!-- COUPLE -->
     <section class="couple">
-      <p class="section-subtitle">Two Hearts, One Beautiful Journey</p>
+      <div class="couple-layout">
+        <figure class="couple-photo-wrap reveal">
+          <img
+            src="./assets/couple-outdoor.jpeg"
+            alt="Sarath and Krishna Priya"
+            class="couple-photo"
+          />
+          <figcaption class="photo-caption">Sarath &amp; Krishna Priya</figcaption>
+        </figure>
 
-      <h2>Bride & Groom</h2>
+        <div class="couple-copy">
+          <p class="eyebrow reveal">Two Hearts, One Journey</p>
+          <h2 class="section-title reveal">Bride &amp; Groom</h2>
 
-      <div class="couple-container">
-        <!-- GROOM -->
+          <div class="person reveal">
+            <p class="person-label">The Groom</p>
+            <h3 class="person-name">Sarath N P</h3>
+            <p class="person-meta">
+              S/O Late Raveendran
+              <br />
+              Kalyani Nivas · Nambyaar Parambil
+              <br />
+              Malaparamba
+            </p>
+          </div>
 
-        <div class="card">
-          <div class="person-icon">🤵</div>
+          <div class="couple-divider reveal" aria-hidden="true"></div>
 
-          <p class="person-title">The Groom</p>
-
-          <h2>Sarath N P</h2>
-
-          <div class="card-line"></div>
-
-          <p>
-            <strong> S/O Late Raveendran </strong>
-          </p>
-
-          <p>Kalyani Nivas</p>
-
-          <p>Nambyaar Parambil</p>
-
-          <p>Malaparamba</p>
-        </div>
-
-        <!-- BRIDE -->
-
-        <div class="card">
-          <div class="person-icon">👰</div>
-
-          <p class="person-title">The Bride</p>
-
-          <h2>Krishna Priya</h2>
-
-          <div class="card-line"></div>
-
-          <p>
-            <strong> D/O Late Muralidharan </strong>
-          </p>
-
-          <p>Thiruvaatil (H)</p>
-
-          <p>Kollam</p>
-
-          <p>Koyilandi</p>
+          <div class="person reveal">
+            <p class="person-label">The Bride</p>
+            <h3 class="person-name">Krishna Priya</h3>
+            <p class="person-meta">
+              D/O Late Muralidharan
+              <br />
+              Thiruvaatil (H) · Kollam
+              <br />
+              Koyilandi
+            </p>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- =====================================
-       WEDDING CEREMONY
-  ====================================== -->
+    <!-- CEREMONY -->
+    <section class="ceremony">
+      <div class="section-inner narrow">
+        <p class="eyebrow reveal">Join Us for the Celebration</p>
+        <h2 class="section-title reveal">Wedding Ceremony</h2>
 
-    <section class="details">
-      <p class="section-subtitle">Join Us for the Celebration</p>
-
-      <h2>Wedding Ceremony</h2>
-
-      <div class="details-card">
-        <div class="detail-icon">💍</div>
-
-        <h3>06 September 2026</h3>
-
-        <p>Sunday</p>
-
-        <div class="small-line"></div>
-
-        <p>
-          <strong> Muhurtham </strong>
-        </p>
-
-        <p class="ceremony-time">11:56 AM – 12:44 PM</p>
-
-        <div class="small-line"></div>
-
-        <p>
-          <strong> Nalanda Auditorium </strong>
-
-          <br />
-
-          Kozhikode, Kerala
-        </p>
-
-        <a
-          href="https://maps.app.goo.gl/UJEwmoh7u9uJYMye8?g_st=awb"
-          target="_blank"
-        >
-          <button>📍 View Venue</button>
-        </a>
+        <div class="event reveal">
+          <p class="event-date">06 September 2026 · Sunday</p>
+          <div class="event-line" aria-hidden="true"></div>
+          <p class="event-label">Muhurtham</p>
+          <p class="event-time">11:56 AM – 12:44 PM</p>
+          <div class="event-line" aria-hidden="true"></div>
+          <p class="event-venue">
+            <strong>Nalanda Auditorium</strong>
+            <br />
+            Kozhikode, Kerala
+          </p>
+          <a
+            class="btn btn-outline"
+            href="https://maps.app.goo.gl/UJEwmoh7u9uJYMye8?g_st=awb"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            View Venue
+          </a>
+        </div>
       </div>
     </section>
 
-    <!-- =====================================
-       RECEPTION
-  ====================================== -->
-
+    <!-- RECEPTION -->
     <section class="reception">
-      <p class="section-subtitle">An Evening of Joy</p>
+      <div class="reception-bg" aria-hidden="true">
+        <img src="./assets/couple-portrait.jpeg" alt="" />
+        <div class="reception-wash"></div>
+      </div>
+      <div class="section-inner narrow">
+        <p class="eyebrow light reveal">An Evening of Joy</p>
+        <h2 class="section-title light reveal">Reception</h2>
 
-      <h2>Reception</h2>
-
-      <div class="reception-card">
-        <div class="detail-icon">✨</div>
-
-        <h3>06 September 2026</h3>
-
-        <p>Sunday</p>
-
-        <div class="small-line"></div>
-
-        <p class="reception-time">5:00 PM – 9:00 PM</p>
-
-        <p>
-          At Groom's Home
-          <br />
-
-          <strong> Kalyani Nivas </strong>
-        </p>
+        <div class="event event-on-dark reveal">
+          <p class="event-date">06 September 2026 · Sunday</p>
+          <div class="event-line gold" aria-hidden="true"></div>
+          <p class="event-time">5:00 PM – 9:00 PM</p>
+          <p class="event-venue">
+            At Groom's Home
+            <br />
+            <strong>Kalyani Nivas</strong>
+          </p>
+        </div>
       </div>
     </section>
 
-    <!-- =====================================
-       CONTACT
-  ====================================== -->
-
-    <section class="contact">
-      <p class="section-subtitle">For Further Information</p>
-
-      <h2>Contact Us</h2>
-
-      <div class="contact-numbers">
-        <a href="tel:7907174744"> 📞 7907174744 </a>
-
-        <a href="tel:9656660201"> 📞 9656660201 </a>
-      </div>
-    </section>
-
-    <!-- =====================================
-       ONE PHOTO
-  ====================================== -->
-
+    <!-- GALLERY -->
     <section class="gallery">
-      <p class="section-subtitle">Our Beautiful Memory</p>
+      <div class="section-inner">
+        <p class="eyebrow reveal">Our Beautiful Memories</p>
+        <h2 class="section-title reveal">Moments of Love</h2>
 
-      <h2>Moments of Love</h2>
-
-      <div class="gallery-grid">
-        <img
-          src="./assets/couple.jpeg"
-          alt="Sarath and Krishna Priya"
-          class="couple-photo"
-        />
+        <div class="gallery-grid">
+          <figure class="gallery-item reveal">
+            <img
+              src="./assets/couple-portrait.jpeg"
+              alt="Sarath and Krishna Priya smiling together"
+            />
+          </figure>
+          <figure class="gallery-item reveal">
+            <img
+              src="./assets/couple-outdoor.jpeg"
+              alt="Sarath and Krishna Priya in traditional attire"
+            />
+          </figure>
+        </div>
       </div>
     </section>
 
-    <!-- =====================================
-       FOOTER
-  ====================================== -->
+    <!-- CONTACT -->
+    <section class="contact">
+      <div class="section-inner narrow">
+        <p class="eyebrow reveal">For Further Information</p>
+        <h2 class="section-title reveal">Contact Us</h2>
+        <div class="contact-links reveal">
+          <a href="tel:7907174744">7907174744</a>
+          <a href="tel:9656660201">9656660201</a>
+        </div>
+      </div>
+    </section>
 
+    <!-- FOOTER -->
     <footer class="footer">
-      <div class="footer-design">❦ &nbsp; ❦ &nbsp; ❦</div>
-
-      <h2>Thank You ❤️</h2>
-
+      <div class="footer-ornament" aria-hidden="true"></div>
+      <h2 class="footer-thanks">Thank You</h2>
       <p>
         Your presence and blessings
         <br />
         will make our day truly memorable.
       </p>
-
-      <p class="with-love">With Love,</p>
-
-      <h3>Sarath & Krishna Priya</h3>
+      <p class="with-love">With love,</p>
+      <p class="footer-names">Sarath &amp; Krishna Priya</p>
     </footer>
-
-    <!-- JAVASCRIPT -->
 
     <script src="script.js"></script>
   </body>
